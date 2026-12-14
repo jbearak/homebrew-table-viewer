@@ -1,8 +1,8 @@
 # Homebrew cask for the standalone Table Viewer macOS app. The release workflow
 # in jbearak/table-viewer owns version and sha256 updates.
 cask "table-viewer" do
-  version "0.21.2"
-  sha256 "88a1df32be34f16682bb72f287f4c4fe76a9c02558f65bc0e4d611bccb138f5e"
+  version "0.21.3"
+  sha256 "c1d3477d3818b40c35eb36fb73e5b9e45eba9039ab939c97a0cda73eeca9676b"
 
   url "https://github.com/jbearak/table-viewer/releases/download/v#{version}/table-viewer-#{version}-arm64.dmg",
       verified: "github.com/jbearak/table-viewer/"
